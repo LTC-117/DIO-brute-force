@@ -1,0 +1,28 @@
+# Arquivos temporários e logs de execução local
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Artefatos locais de captura / scanner
+*.pcap
+*.pcapng
+*.gnmap
+*.xml
+resultados/
+captures/
+
+# Ambiente Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arquivos locais de sessão / credenciais reais (nunca versionar)
+.env
+*.key
+*.pem
+id_rsa
+id_rsa.pub
